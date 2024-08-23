@@ -3,6 +3,8 @@ Currently the UI System is Really Basic!
 We have 2 main classes that we need to use `UIManager` an important class because of his core functionality and the `GameDisplayBuilder`.
 So now lets break down how the system works.
 
+## Basic UI
+
 We need a `Player` and a Class that imports `GameDisplayBuilder`
 
 An Example class could be
@@ -71,3 +73,15 @@ Now the result in game will be
 ![immagine](https://github.com/user-attachments/assets/ae9ba8c4-3abd-4756-ac61-bad02d229763)
 
 Note that a class that could be helpful is HintHelper
+
+## Send Notifications / Messages
+
+The advantage of this UI are endless you can send notification specific to a player (Currently its complicated but in the future it will be easier)
+```c#
+                    if (player.GameObject.TryGetComponent(out UIManager hud))
+                    {
+                        hud.AddMessage(UIScreenZone.Notifications, "Hey you got a notification", 10);
+                    }
+```
+
+This system can be used to send messages everywhere in the UI for some times.
