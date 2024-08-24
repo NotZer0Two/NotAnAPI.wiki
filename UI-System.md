@@ -121,6 +121,7 @@ Like before we have the same class that lets us, customize the UI, now lets talk
         public override UIType UI { get; set; } = UIType.Alive;
     }
 ```
+(Note that text can still use the other rich tags and use the StringBuilder like before)
 
 This is a simple element that displays in the (-500, 300) position of your screen the text "Hello World", for using other methods like Profile Picture can be directly used by writing "PFP" inside the Text variable
 
