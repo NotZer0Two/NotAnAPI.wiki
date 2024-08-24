@@ -19,6 +19,8 @@ Here's an Example on how to use this with both Player and Server that can run th
 
         public override string[] GetPerms() => null;
 
+        public override string[] GetUsage() => ["string"];
+
         public override bool Function(string[] args, ICommandSender sender, out string result)
         {
             if (!TryGetArgument(args, 1, out string arg1) || !int.TryParse(arg1, out int id))
@@ -47,6 +49,8 @@ Now if we run `/example 1` or `example 1` in the RA we should get "Is your numbe
         public override string GetCommandName() => "Example";
 
         public override string GetDescription() => "Example command.";
+
+        public override string[] GetUsage() => ["string"];
 
         public override bool GetRequirePlayer() => true;
 
