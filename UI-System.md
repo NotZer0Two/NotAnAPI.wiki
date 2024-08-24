@@ -136,6 +136,14 @@ Now lets talk about the OnRender, Like React this uses a render system that can 
 
 Just like this or modifying anything releated to this element
 
+Now that we know how to create and manage this Class we can now add the Component to the player and seeing the result in game
+
+```c#
+            PersonalElementDisplay display = new PersonalElementDisplay(StringBuilderPool.Shared.Rent());
+
+            player.GameObject.AddComponent<UIManager>()._mainDisplay = display;
+```
+
 ## Send Notifications / Messages
 
 The advantage of this UI are endless you can send notification specific to a player
